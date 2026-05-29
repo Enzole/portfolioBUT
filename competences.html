@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Compétences</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Portfolio<span>.</span></h1>
+        <p class="subtitle">BUT Informatique - Parcours B</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="competences.html" class="active">Compétences</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Introduction -->
+        <section class="card" style="border-color: transparent; background-color: transparent; padding: 0;">
+            <p style="color: var(--text-muted);">Cette section détaille les compétences techniques (Hard Skills) et transversales (Soft Skills) acquises tout au long de ma formation et de mes projets personnels. Chaque aptitude est ancrée dans des situations concrètes et des défis réels.</p>
+        </section>
+
+        <!-- SECTION : HARD SKILLS -->
+        <section class="card">
+            <h2>/* Compétences Techniques (Hard Skills) */</h2>
+            
+            <h3 style="color: var(--text-main); font-size: 1.1rem; margin-top: 1.5rem; margin-bottom: 0.5rem;">Administration Système & Infrastructure</h3>
+            <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-muted);">
+                <li><strong style="color: var(--text-main);">Systèmes d'exploitation :</strong> Maîtrise des environnements Windows et Linux. L'installation et le paramétrage de systèmes comme Debian ont été validés lors de la configuration de machines virtuelles pour des environnements de développement[cite: 3].</li>
+                <li><strong style="color: var(--text-main);">Hébergement & Conteneurisation :</strong> Mise en place d'un reverse proxy (Traefik) et déploiement de multiples instances isolées via Docker lors de la conception d'une infrastructure d'hébergement automatisée.</li>
+                <li><strong style="color: var(--text-main);">Gestion de Homeserver :</strong> Administration d'un serveur personnel, démontrant une capacité à maintenir une infrastructure de bout en bout en dehors du cadre strictement scolaire.</li>
+            </ul>
+
+            <h3 style="color: var(--text-main); font-size: 1.1rem; margin-bottom: 0.5rem;">Scripting & Automatisation (DevOps)</h3>
+            <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-muted);">
+                <li><strong style="color: var(--text-main);">Multiples langages de Shell :</strong> Utilisation avancée de Bash, Zsh, Fish et PowerShell pour l'interaction système et l'automatisation des tâches quotidiennes.</li>
+                <li><strong style="color: var(--text-main);">Automatisation des déploiements :</strong> Création de scripts Bash pour automatiser le déploiement de bases de données et d'applications d'entreprise, et utilisation d'Ansible pour la gestion des configurations.</li>
+            </ul>
+
+            <h3 style="color: var(--text-main); font-size: 1.1rem; margin-bottom: 0.5rem;">Développement & Sécurité</h3>
+            <ul style="margin-left: 1.5rem; margin-bottom: 1.5rem; color: var(--text-muted);">
+                <li><strong style="color: var(--text-main);">Programmation :</strong> Développement en Java (POO), C et Python (Scripting).</li>
+            </ul>
+        </section>
+
+        <!-- SECTION : SOFT SKILLS -->
+        <section class="card">
+            <h2>/* Compétences Transversales (Soft Skills) */</h2>
+            
+            <ul style="margin-left: 1.5rem; margin-top: 1rem; color: var(--text-muted);">
+                <li style="margin-bottom: 1rem;">
+                    <strong style="color: var(--text-main);">Autonomie et Curiosité technique :</strong><br>
+                    Le maintien de mon propre Homeserver, l'apprentissage de différents environnements Shell (Fish, Zsh, Bash, PowerShell) et l'utilisation d'outils comme le Flipper Zero ou Ansible prouvent ma capacité à m'auto-former et à explorer des technologies complexes de mon propre chef.
+                </li>
+                <li style="margin-bottom: 1rem;">
+                    <strong style="color: var(--text-main);">Travail en équipe et Communication :</strong><br>
+                    Une communication efficace au sein de mes différents groupes de travails a été indispensable pour répartir les tâches et mener à bien des projets de développement collaboratifs. De plus, un projet de réalisation de contenu vidéo m'a appris à adapter mon discours technique pour le rendre compréhensible à un public non expert.
+                </li>
+                <li style="margin-bottom: 1rem;">
+                    <strong style="color: var(--text-main);">Adaptabilité et Résolution de problèmes :</strong><br>
+                    Face aux contraintes d'infrastructure complexes (réseaux segmentés, gestion de bases de données isolées par client, routage), j'ai su faire preuve de persévérance pour déboguer les erreurs de déploiement et garantir une architecture stable.
+                </li>
+            </ul>
+        </section>
+
+        <!-- SECTION : ANALYSE RÉFLEXIVE -->
+        <section class="card">
+            <h2>/* Posture Réflexive sur mes apprentissages */</h2>
+            
+            <p>Mon parcours du Semestre 1 au Semestre 4 marque une transition importante entre l'apprentissage des fondamentaux théoriques et la maîtrise d'environnements de production réels. Au début de ma formation, mes compétences étaient segmentées (un projet en développement orienté objet, un autre en base de données, etc.). </p>
+            <p>La principale difficulté que j'ai su surmonter a été d'apprendre à <strong>faire communiquer ces technologies entre elles</strong> (par exemple, relier un conteneur d'application à une base de données derrière un reverse proxy). </p>
+            <p>Aujourd'hui, ma passion pour l'automatisation (Ansible, Scripting) et la gestion d'infrastructures (Linux, Homeserver) me pousse naturellement vers des problématiques liées au DevOps, à l'administration système et à la sécurité. Si c'était à refaire, j'intégrerais les concepts d'automatisation et de conteneurisation beaucoup plus tôt dans mes processus de travail pour gagner en efficacité. Mon objectif à court terme est de professionnaliser ces pratiques pour être pleinement opérationnel en entreprise.</p>
+        </section>
+
+    </main>
+
+    <footer>
+    </footer>
+
+</body>
+</html>
